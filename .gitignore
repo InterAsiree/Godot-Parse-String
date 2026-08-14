@@ -1,0 +1,5 @@
+# Godot editor cache
+.godot/
+
+# Import metadata (regenerated automatically on first open)
+*.import
